@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Weird Internet Codex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise"></div>
+
+<main>
+
+    <div class="codex-clock">
+
+    <div id="clock-time"></div>
+
+    <div id="clock-date"></div>
+    </div>
+
+    <div class="window-content">
+        <p>NODE STATUS: ONLINE</p>
+        <p>SIGNAL STRENGTH: GOOD</p>
+        <p>LAST TRANSMISSION: 06.11.26</p>
+
+</div>
+
+<div class="codex-desktop">
+
+  <div class="codex-icons">
+
+        <button class="codex-icon"
+            onclick="openWindow('static')">
+      <img class="codex-icon-image"
+         src="assets/images/Skillicon6_31.png"
+         alt="The Static Room">
+      <span class="codex-icon-label">
+        The Static Room
+      </span>
+    </button>
+
+    <button class="codex-icon"
+            onclick="openWindow('space')">
+      <img class="codex-icon-image"
+         src="assets/images/Skillicon6_35.png"
+         alt="Follow The Signal">
+      <span class="codex-icon-label">
+        Build Your Own Space
+      </span>
+    </button>
+
+    <button class="codex-icon"
+            onclick="openWindow('tools')">
+      <img class="codex-icon-image"
+         src="assets/images/Skillicon6_12.png"
+         alt="Follow The Signal">
+      <span class="codex-icon-label">
+        Reclaim Your Tools
+      </span>
+    </button>
+
+    <button class="codex-icon"
+            onclick="openWindow('signal')">
+      <img class="codex-icon-image"
+         src="assets/images/Skillicon6_39.png"
+         alt="Follow The Signal">
+      <span class="codex-icon-label">
+        Follow The Signal
+      </span>
+    </button>
+
+  </div>
+
+</div>
+
+<div id="static" class="codex-desktop codex-window codex-hidden">
+  <div class="codex-titlebar">
+    The Static Room
+    <button onclick="closeWindow('static')">
+        X
+    </button>
+  </div>
+<img class="codex-icon-image"
+         src="assets/images/smalllogo.png" width="300" height="200"
+         alt="The Static Room">
+
+  <p>RETVRN</p>
+
+  <a href="https://thestaticroom.neocities.org">Go Home→</a>
+</div>
+
+<div id="space" class="codex-window codex-hidden">
+  <div class="codex-titlebar">
+    Build Your Own Space
+    <button onclick="closeWindow('space')">
+        X
+    </button>
+  </div>
+
+<img class="codex-icon-image"
+         src="assets/images/build-cover.png" width="300" height="200"
+         alt="Build Your Corner of the Internet">
+
+  <p>Create your own personal websites...</p>
+
+  <a href="https://thestaticroom.neocities.org/space">Open Section →</a>
+</div>
+
+<div id="tools" class="codex-desktop codex-window codex-hidden">
+  <div class="codex-titlebar">
+    Reclaim Your Tools
+    <button onclick="closeWindow('tools')">
+        X
+    </button>
+  </div>
+  <button class="codex-icon"
+        onclick="openWindow('tools')">
+
+</button>
+
+<img class="codex-icon-image"
+         src="assets/images/watched-cover.png" width="300" height="200"
+         alt="How to Be Weird Without Being Watched ">
+
+  <p>Linux, open source software...</p>
+
+  <a href="https://thestaticroom.neocities.org/tools">Open Section →</a>
+</div>
+
+<div id="signal" class="codex-desktop codex-window codex-hidden">
+  <div class="codex-titlebar">
+    Follow the Signal
+    <button onclick="closeWindow('signal')">
+        X
+    </button>
+  </div>
+
+  <p>RSS feeds, weird websites, digital folk art...</p>
+
+  <a href="https://thestaticroom.neocities.org/weird/follow-the-signal.html">Open Section →</a>
+</div>
+
+<div class="codex-taskbar">
+
+    Weird Internet Codex OS v0.1
+
+</div>
+
+</main>
+
+<script>
+
+function openWindow(id) {
+  document
+    .getElementById(id)
+    .classList.remove("codex-hidden");
+}
+
+function closeWindow(id) {
+  document
+    .getElementById(id)
+    .classList.add("codex-hidden");
+}
+
+function updateClock() {
+
+    const now = new Date();
+
+    document.getElementById("clock-time")
+        .textContent =
+        now.toLocaleTimeString();
+
+    document.getElementById("clock-date")
+        .textContent =
+        now.toLocaleDateString(undefined, {
+            weekday: 'long',
+            month: 'long',
+            day: 'numeric'
+        });
+}
+
+updateClock();
+setInterval(updateClock, 1000);
+
+</script>
+
+</body>

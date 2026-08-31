@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Static Room</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise"></div>
+
+<header>
+  <h1 class="glitch" data-text="THE STATIC ROOM"></h1>
+</header>
+
+<nav class="main-nav">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="blog.html">Blog</a>
+  <a href="https://thestaticroom.itch.io/" target="_blank">Itch.io</a>
+</nav>
+
+<main>
+
+  <div class="desktop">
+
+    <!-- STATUS WINDOW -->
+    <div class="window soft">
+      <div class="window-header">
+        <span>status.exe</span>
+        <div class="window-buttons">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="window-content status-grid">
+        <div>
+          <h3>📖 Currently Reading</h3>
+          <p>Solanacea by DarkChibiShadow</p>
+        </div>
+        <div>
+          <h3>🎧 Currently Listening</h3>
+          <p>In the Desert (2026 album from RetroSynth Records</p>
+        </div>
+        <div>
+          <h3>🎮 Currently Playing</h3>
+          <p>Liminalcore</p>
+        </div>
+        <div>
+          <h3>🧠 Currently Learning</h3>
+          <p>HTML, CSS, glitch magic</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT WINDOW -->
+    <div class="window">
+      <div class="window-header">
+        <span>about.exe</span>
+        <div class="window-buttons">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="window-content">
+        <p>Welcome to the Static Room.</p>
+        <p>A place for glitches, experiments, and loud ideas.</p>
+        <h2>Currently Glitching</h2>
+        <img src="assets/images/dex-neutral.png" class="avatar">
+      </div>
+    </div>
+
+    <div class="window">
+
+  <div class="window-header">
+    <span>music_player.exe</span>
+  </div>
+
+  <div class="window-content">
+
+    <img src="assets/images/dex-headphones.png" class="avatar">
+
+    <p>> recovered audio fragment</p>
+
+    <audio id="radio-player" controls></audio>
+
+    <p id="track-name">
+      > loading strange signal...
+    </p>
+
+  </div>
+
+</div>
+
+  </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

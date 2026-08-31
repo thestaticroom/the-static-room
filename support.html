@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPPORT_THE_STATIC_ROOM</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+            --neon-lime: #39FF14;
+            --neon-mag: #FF00FF;
+            --deep-space: #0A0E27;
+            --clown-mint: #B8E0D2;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--deep-space);
+            color: var(--clown-mint);
+            font-family: 'Courier New', monospace;
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        .support-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: var(--neon-mag);
+            text-shadow: 0 0 20px var(--neon-mag);
+            margin-bottom: 1rem;
+            font-size: 2.5rem;
+            animation: glitch 2s infinite;
+        }
+
+        @keyframes glitch {
+            0%, 100% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px); }
+            40% { transform: translate(-2px, -2px); }
+            60% { transform: translate(2px, 2px); }
+            80% { transform: translate(2px, -2px); }
+        }
+
+        .support-section {
+            border: 2px solid var(--neon-lime);
+            padding: 1.5rem;
+            margin: 2rem 0;
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.3);
+            background: rgba(10, 14, 39, 0.8);
+        }
+
+        .support-section h2 {
+            color: var(--neon-lime);
+            text-shadow: 0 0 10px var(--neon-lime);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            border-bottom: 1px dashed var(--neon-lime);
+            padding-bottom: 0.5rem;
+        }
+
+        .support-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .support-option {
+            border: 1px solid var(--neon-mag);
+            padding: 1rem;
+            background: rgba(255, 0, 255, 0.05);
+            transition: all 0.3s;
+        }
+
+        .support-option:hover {
+            box-shadow: 0 0 20px var(--neon-mag);
+            transform: translateY(-3px);
+        }
+
+        .support-option h3 {
+            color: var(--neon-mag);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .support-option a {
+            color: var(--clown-mint);
+            text-decoration: none;
+            text-shadow: 0 0 5px var(--clown-mint);
+            border-bottom: 1px dotted var(--neon-lime);
+        }
+
+        .support-option a:hover {
+            color: var(--neon-lime);
+            text-shadow: 0 0 10px var(--neon-lime);
+        }
+
+        .zero-support-image {
+            width: 100%;
+            max-width: 600px;
+            margin: 2rem auto;
+            display: block;
+            border: 3px solid var(--neon-lime);
+            box-shadow: 0 0 20px var(--neon-lime);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 2rem;
+            color: var(--neon-lime);
+            text-decoration: none;
+            text-shadow: 0 0 10px var(--neon-lime);
+            border: 2px solid var(--neon-lime);
+            padding: 0.5rem 1.5rem;
+            transition: all 0.3s;
+        }
+
+        .back-link:hover {
+            background: var(--neon-lime);
+            color: var(--deep-space);
+            box-shadow: 0 0 20px var(--neon-lime);
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--neon-mag);
+            color: var(--deep-space);
+            padding: 0.2rem 0.5rem;
+            font-size: 0.8rem;
+            margin-left: 0.5rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="support-container">
+        <h1>// SUPPORT_THE_STATIC_ROOM</h1>
+        
+        <p style="font-size: 1.1rem; margin-bottom: 2rem;">
+            > CHOOSE YOUR SUPPORT PROTOCOL. EVERY SIGNAL BOOST MATTERS.
+        </p>
+
+        <!-- DIRECT PURCHASES -->
+        <div class="support-section">
+            <h2>> DIRECT_PURCHASES <span class="tag">$$$</span></h2>
+            <div class="support-grid">
+                <div class="support-option">
+                    <h3>ITCH.IO SHOP</h3>
+                    <p>Zines, TTRPGs, ebooks, and digital downloads.</p>
+                    <a href="https://thestaticroom.itch.io/" target="_blank">> VISIT_ITCH_SHOP</a>
+                </div>
+                <div class="support-option">
+                    <h3>KO-FI SHOP</h3>
+                    <p>Stream overlays, PNGtuber assets, digital tools.</p>
+                    <a href="https://ko-fi.com/thestaticroom/shop" target="_blank">> VISIT_KOFI_SHOP</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- TIPS & MEMBERSHIPS -->
+        <div class="support-section">
+            <h2>> TIPS_AND_RECURRING <span class="tag">$$</span></h2>
+            <div class="support-grid">
+                <div class="support-option">
+                    <h3>KO-FI TIPS</h3>
+                    <p>Buy me a coffee (or coffee substitute). One-time or recurring.</p>
+                    <a href="https://ko-fi.com/thestaticroom" target="_blank">> SEND_TIP</a>
+                </div>
+                <div class="support-option">
+                    <h3>PATREON</h3>
+                    <p>Monthly support with exclusive rewards.</p>
+                    <a href="https://patreon.com/thestaticroom" target="_blank">> JOIN_PATREON</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- AFFILIATE LINKS -->
+        <div class="support-section">
+            <h2>> AFFILIATE_LINKS <span class="tag">$</span></h2>
+            <p style="margin-bottom: 1rem;">Look, we live in a corpo dystopia. 
+                If you have to buy a book and the author is only on Amazon, use this link. 
+                Amazon pays me a cut out of their monopoly profits, and it doesn't hurt the author. 
+                But if they have a direct link, use that instead. 
+                If you want to buy books without feeding the beast, use my Bookshop.org link.</p>
+            <div class="support-grid">
+                <div class="support-option">
+                    <h3>AMAZON AFFILIATE</h3>
+                    <p>Books, tech, random stuff.</p>
+                    <a href="https://amzn.to/4uvNRnT" target="_blank">> SHOP_AMAZON</a>
+                </div>
+                <div class="support-option">
+                    <h3>BOOKSHOP.ORG</h3>
+                    <p>Buy books, support small businesses.</p>
+                    <a href="https://bookshop.org/shop/thestaticroom" target="_blank">> SHOP_BOOKSHOP</a>
+                </div>
+            </div>
+        </div>
+
+            <!-- FREE SUPPORT (Your Image) -->
+        <div class="support-section">
+            <h2>> FREE_SUPPORT_PROTOCOLS</h2>
+            <img src="/assets/images/zero-support.png" alt="How to Support a Creator for $0.00" class="zero-support-image">
+        </div>
+
+        <!-- SIGNAL BOOST -->
+        <div class="support-section">
+            <h2>> SIGNAL_BOOST <span class="tag">FREE</span></h2>
+            <div class="support-grid">
+                <div class="support-option">
+                    <h3>LEAVE_A_REVIEW</h3>
+                    <p>Reviews on Itch, Amazon, Goodreads help more than you know.</p>
+                </div>
+                <div class="support-option">
+                    <h3>FOLLOW_SOCIALS</h3>
+                    <a href="https://bsky.app/profile/staticshepherd.bsky.social" target="_blank">Bluesky </a> <a href="https://www.tumblr.com/blog/thestaticroom" target="_blank">Tumblr </a>
+                </div>
+            </div>
+        </div>
+
+        <a href="index.html" class="back-link">← RETURN_TO_BASE</a>
+    </div>
+</body>
+</html>
